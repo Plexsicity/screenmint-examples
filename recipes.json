@@ -1,0 +1,37 @@
+{
+  "screenshot": {
+    "url": "https://screenmint.dev/examples/fold-press/catalog.html",
+    "width": 1280,
+    "height": 720,
+    "format": "jpeg"
+  },
+  "pdf": {
+    "url": "https://screenmint.dev/examples/fold-press/catalog.html",
+    "format": "pdf"
+  },
+  "card": {
+    "title": "The print catalogue",
+    "description": "A selection of limited edition prints",
+    "site_name": "Fold Press",
+    "bg_color": "#172521",
+    "text_color": "#ffffff",
+    "accent_color": "#cfed87"
+  },
+  "video": {
+    "url": "https://screenmint.dev/examples/fold-press/catalog.html",
+    "width": 1280,
+    "height": 720,
+    "format": "mp4",
+    "seconds": 5,
+    "scroll": true
+  },
+  "smooth": {
+    "url": "https://screenmint.dev/examples/fold-press/catalog.html",
+    "width": 1920,
+    "height": 1080,
+    "format": "mp4",
+    "seconds": 12,
+    "scroll": true,
+    "async": true
+  }
+}
