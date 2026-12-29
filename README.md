@@ -17,6 +17,16 @@ The tour is edited from real samples. Click a filename below to see the original
 
 [Visit the original shop](https://screenmint.dev/examples/fold-press/catalog.html) · [Get a free API key](https://screenmint.dev/register/api?utm_source=github&utm_medium=examples&utm_campaign=screenmint_examples) · [Read the API reference](https://screenmint.dev/docs?utm_source=github&utm_medium=examples&utm_campaign=screenmint_examples#quickstart)
 
+## Turn one screenshot into a portfolio GIF
+
+[Watch the 40-second tutorial](https://screenmint.dev/guides/scrolling-gif?utm_source=github&utm_medium=examples&utm_campaign=gif_guide) or [open the free editor](https://screenmint.dev/website-video/scrolling-gif/?utm_source=github&utm_medium=examples&utm_campaign=gif_guide). The editor runs in your browser. It needs no account, API key or credits.
+
+1. Use the Fold Press sample or drop in your own full-page screenshot.
+2. Choose **1:1**, leave **Start** at **0%** and move **End** to **60%**. Covering less of the page slows the scroll while keeping the loop at five seconds.
+3. Press **Play**, then **Download GIF**.
+
+[Get the finished GIF](https://github.com/Plexsicity/screenmint-examples/releases/download/demo-2026-12/Screenmint-Fold-Press.gif) · Download the captioned tutorial in [landscape](https://github.com/Plexsicity/screenmint-examples/releases/download/demo-2026-12/Screenmint-GIF-guide.mp4) or [portrait](https://github.com/Plexsicity/screenmint-examples/releases/download/demo-2026-12/Screenmint-GIF-guide-vertical.mp4). Both use AI narration over the real editor.
+
 ## Preview a request
 
 Clone or download this repository, then open its directory. Choose Python 3.10+ or Node.js 22+. Both scripts use the standard library. Preview commands run offline without an account.
