@@ -100,6 +100,25 @@ The `smooth` example requests a 1920 × 1080 MP4 at 12 seconds. Start it **once*
 
 A status check reads the existing job without requesting another render. Wait if the job is queued or processing. When it finishes, the check returns the video URL. If a request times out, check your dashboard before submitting again.
 
+## Plan a month of captures offline
+
+The [Screenmint Capture skill](skills/screenmint-capture/SKILL.md) previews the request bodies and estimates the smallest monthly plan for the example sizes. The planner uses Python 3.10+ with no dependencies, network calls or API key.
+
+```sh
+python skills/screenmint-capture/scripts/plan.py --demo
+python skills/screenmint-capture/scripts/plan.py --screenshots 300 --pdfs 12 --cards 6 --video 8x5 --smooth 2x12
+```
+
+The first command previews the four gallery outputs. The second budgets **354 fresh credits** for 300 screenshots, 12 PDFs, six cards, eight five-second MP4s and two smooth 12-second MP4s. Video credits round up separately for each clip. [Check the current limits](https://screenmint.dev/pricing?utm_source=github&utm_medium=skill&utm_campaign=screenmint_capture) before ordering.
+
+To use it with a compatible coding assistant, [review the script](skills/screenmint-capture/scripts/plan.py) and install the skill in a project with the [Skills CLI](https://skills.sh/docs/cli).
+
+```sh
+npx skills add Plexsicity/screenmint-examples --skill screenmint-capture --project
+```
+
+Try asking “What does it cost to capture 30 pages as screenshots and five-second videos every month? Show the requests without sending them.” For an online estimate, [connect the read-only MCP planner](https://screenmint.dev/docs?utm_source=github&utm_medium=skill&utm_campaign=screenmint_capture#capture-planner).
+
 ## Plan a recurring job
 
 - **Directory thumbnails** — [Batch up to 50 pages per request](https://screenmint.dev/tools/batch-screenshots?utm_source=github&utm_medium=examples&utm_campaign=screenmint_examples). Updating 300 listings once takes six batches and up to 300 credits.

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Screenmint Capture"
+  short_description: "Preview capture requests and estimate render credits"
