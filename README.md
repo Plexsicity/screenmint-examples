@@ -15,6 +15,10 @@ The tour is edited from real samples. Click a filename below to see the original
 | A printable version | [Two-page PDF](samples/catalog.pdf) | A client handout using the site’s print styles |
 | A link preview | [1200 × 630 social card](samples/print-card.jpg) | An Open Graph image made from your text and colours |
 
+**Share a specific example** · [Video](https://screenmint.dev/demo/video?utm_source=github&utm_medium=examples&utm_campaign=screenmint_examples) · [Screenshot](https://screenmint.dev/demo/screenshot?utm_source=github&utm_medium=examples&utm_campaign=screenmint_examples) · [PDF](https://screenmint.dev/demo/pdf?utm_source=github&utm_medium=examples&utm_campaign=screenmint_examples) · [Social card](https://screenmint.dev/demo/card?utm_source=github&utm_medium=examples&utm_campaign=screenmint_examples)
+
+[**Download the media kit**](https://github.com/Plexsicity/screenmint-examples/releases/download/demo-2026-12/Screenmint-media-kit.zip) (25.8 MB). It includes both videos in landscape and portrait, branded covers, original results and suggested alt text. Unzip it and open `index.html` to preview the files offline.
+
 [Visit the original shop](https://screenmint.dev/examples/fold-press/catalog.html) · [Get a free API key](https://screenmint.dev/register/api?utm_source=github&utm_medium=examples&utm_campaign=screenmint_examples) · [Read the API reference](https://screenmint.dev/docs?utm_source=github&utm_medium=examples&utm_campaign=screenmint_examples#quickstart)
 
 ## Turn one screenshot into a portfolio GIF
