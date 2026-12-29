@@ -1,16 +1,25 @@
-# Screenmint API examples for Python and Node.js
+# Capture a website with Screenmint
 
-Take a **website screenshot**, turn a catalogue into a **PDF**, design an **Open Graph image** or record a **scrolling MP4**. Both scripts use the standard library. You can preview every request offline without an account.
+**One print shop, four formats.** Record a five-second website video, capture the first screen, print an A4 catalogue and generate a social preview from the shop’s title and colours. This demo uses Fold Press, a fictional print shop.
 
-[Get a free API key](https://screenmint.dev/register/api?utm_source=github&utm_medium=examples&utm_campaign=screenmint_examples) · [API reference](https://screenmint.dev/docs?utm_source=github&utm_medium=examples&utm_campaign=screenmint_examples#quickstart) · [Estimate credits](https://screenmint.dev/pricing?utm_source=github&utm_medium=examples&utm_campaign=screenmint_examples#credit-planner)
+[![Screenmint tour showing the Fold Press video, screenshot, two-page PDF and social preview](samples/screenmint.gif)](https://screenmint.dev/demo?utm_source=github&utm_medium=examples&utm_campaign=screenmint_examples#tour)
 
-[![1280 × 720 screenshot of the Fold Press print catalogue](samples/catalog.jpg)](https://screenmint.dev/examples/fold-press/catalog.html)
+[**Open the interactive demo**](https://screenmint.dev/demo?utm_source=github&utm_medium=examples&utm_campaign=screenmint_examples) · [Explore the notebook](showcase.ipynb) · [Open in Google Colab](https://colab.research.google.com/github/Plexsicity/screenmint-examples/blob/main/showcase.ipynb)
 
-The image above is a real capture of [Fold Press](https://screenmint.dev/examples/fold-press/catalog.html), a fictional print shop. Compare the [two-page A4 PDF](https://screenmint.dev/examples/fold-press/catalog.pdf) with the [12-second video](samples/smooth.mp4) of the same page.
+The tour is edited from real samples. Click a filename below to see the original. Each row shows a separate API call. The notebook reads saved files and previews the requests without an API key.
+
+| What you need | See the result | Use it for |
+| --- | --- | --- |
+| A quick tour | [Scrolling MP4](samples/scroll.mp4) | A five-second portfolio clip |
+| An image for a listing | [1280 × 720 JPEG](samples/catalog.jpg) | A consistent thumbnail |
+| A printable version | [Two-page PDF](samples/catalog.pdf) | A client handout using the site’s print styles |
+| A link preview | [1200 × 630 social card](samples/print-card.jpg) | An Open Graph image made from your text and colours |
+
+[Visit the original shop](https://screenmint.dev/examples/fold-press/catalog.html) · [Get a free API key](https://screenmint.dev/register/api?utm_source=github&utm_medium=examples&utm_campaign=screenmint_examples) · [Read the API reference](https://screenmint.dev/docs?utm_source=github&utm_medium=examples&utm_campaign=screenmint_examples#quickstart)
 
 ## Preview a request
 
-Clone or download this repository, then open its directory. Choose Python 3.10+ or Node.js 22+.
+Clone or download this repository, then open its directory. Choose Python 3.10+ or Node.js 22+. Both scripts use the standard library. Preview commands run offline without an account.
 
 ```sh
 git clone https://github.com/Plexsicity/screenmint-examples.git
@@ -20,7 +29,7 @@ cd screenmint-examples
 | Output | Python | Node.js | Credits for a fresh render |
 | --- | --- | --- | ---: |
 | [1280 × 720 JPEG](samples/catalog.jpg) | `python capture.py screenshot` | `node capture.mjs screenshot` | 1 |
-| [HTML to PDF](https://screenmint.dev/examples/fold-press/catalog.pdf) | `python capture.py pdf` | `node capture.mjs pdf` | 1 |
+| [HTML to PDF](samples/catalog.pdf) | `python capture.py pdf` | `node capture.mjs pdf` | 1 |
 | [1200 × 630 social card](samples/print-card.jpg) | `python capture.py card` | `node capture.mjs card` | 1 |
 | [5-second MP4](samples/scroll.mp4) | `python capture.py video` | `node capture.mjs video` | 3 |
 | [12-second smooth MP4](samples/smooth.mp4) | `python capture.py smooth` | `node capture.mjs smooth` | 6 |
